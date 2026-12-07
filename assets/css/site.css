@@ -301,6 +301,26 @@ html[data-lang="en"] [lang="es"] { display: none !important; }
     color: var(--accent-dark);
 }
 
+.btn-steam {
+    background-color: #1B75BB;
+    color: #FFFFFF;
+    border-color: #1B75BB;
+    box-shadow: 0 4px 14px rgba(27, 117, 187, 0.35);
+}
+
+.btn-steam:hover {
+    background-color: #155A91;
+    border-color: #155A91;
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(21, 90, 145, 0.4);
+}
+
+.steam-icon {
+    width: 1.4rem;
+    height: 1.4rem;
+    flex: none;
+}
+
 .text-link {
     color: var(--accent);
     font-weight: 600;
