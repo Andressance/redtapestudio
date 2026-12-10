@@ -1,7 +1,7 @@
-# Red Tape Studios · redtapestudio.dev
+# Red Tape Studio · redtapestudio.dev
 # GitHub Pages builds this site with Jekyll: shared head, header and footer live
 # in _layouts/ and _includes/, menus and social links in _data/.
-title: Red Tape Studios
+title: Red Tape Studio
 url: https://redtapestudio.dev
 baseurl: ""
 exclude:
