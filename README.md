@@ -1,6 +1,6 @@
 # redtapestudio.dev
 
-Web de Red Tape Studios. GitHub Pages la construye con Jekyll: no hace falta compilar nada a mano.
+Web de Red Tape Studio. GitHub Pages la construye con Jekyll: no hace falta compilar nada a mano.
 
 ## Estructura
 
@@ -33,8 +33,8 @@ El idioma se elige con el botón ES/EN y se recuerda; la primera vez se toma el 
    ```yaml
    ---
    layout: default
-   title_es: Nombre | Red Tape Studios
-   title_en: Name | Red Tape Studios
+   title_es: Nombre | Red Tape Studio
+   title_en: Name | Red Tape Studio
    description: Una frase para buscadores y redes.
    og_image: /nombre-del-juego/img/captura.webp
    styles:
